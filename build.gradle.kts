@@ -19,8 +19,11 @@ dependencies {
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
+// ./gradlew run -Pday=01  runs day01.Day01
+val day = (findProperty("day") as String?)?.padStart(2, '0') ?: "01"
+
 application {
-    mainClass = "aoc.Runner"
+    mainClass = "day$day.Day$day"
 }
 
 tasks.named<JavaExec>("run") {
