@@ -1,0 +1,10 @@
+# Puzzle inputs are personal; AoC asks that they not be shared publicly
+inputs/
+
+.gradle/
+build/
+.idea/
+*.iml
+.vscode/
+out/
+.DS_Store
